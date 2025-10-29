@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: #66bb6a;
+  height: 20vh;
+  color: #ffffff;
+}
+h2 {
+  display: block;
+  display: inline;
+  display: inline-block;
+  width: 40%;
+  padding-left: 160px;
+  margin-top: 40px;
+  font-family: "Sansita Swashed", system-ui;
+}
+
+nav {
+  display: block;
+  display: inline;
+  width: 40%;
+  display: inline-block;
+  text-align: end;
+}
+a {
+  margin-left: 20px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.background {
+  background-image: url("./assets/background.png");
+  height: 80vh;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  text-align: center;
+  background-size: cover;
+  padding-top: 200px;
+}
+
+h1 {
+  font-family: "Sansita Swashed", system-ui;
+}
+
+p {
+  margin-top: 15px;
+  margin-bottom: 15px;
+  margin-left: 300px;
+  width: 50%;
+}
